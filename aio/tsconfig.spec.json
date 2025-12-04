@@ -1,0 +1,12 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../out-tsc/spec",
+    "baseUrl": "../src/app/frontend",
+    "types": ["jest", "node"]
+  },
+  "include": [
+    "src/app/frontend/**/*.spec.ts",
+    "src/app/frontend/**/*.d.ts"
+  ]
+}
